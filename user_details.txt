@@ -1,0 +1,8 @@
+Name: Alefiyah, Age: 21, Email: alafiyamakda10@gmail.com, Password: 123
+Name: Alf, Age: 12, Email: alf@gmail.com, Password: abc
+Name: mariya, Age: 20, Email: mariya@gmail.com, Password: 123
+Name: farida, Age: 12, Email: farida@gmail.com, Password: 123
+Name: purwa, Age: 21, Email: purwa@gmail.com, Password: 123abc
+Name: megha, Age: 30, Email: meghaparekh@gmail.com, Password: 234th
+Name: Alafiya, Age: 21, Email: alafiyamakda10@gmail.com, Password: 123
+Name: Maitry, Age: 21, Email: maitryparikh10@gmail.com, Password: maitry2005
